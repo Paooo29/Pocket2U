@@ -35,3 +35,6 @@ For later updates, run `npm run android:sync` and rebuild in Android Studio. Do 
 Upload the **contents** of this project (including the hidden `.github` folder) to a GitHub repository.
 Open **Actions > Build Android APK > Run workflow**. Once complete, download the `pocket-ledger-debug-apk` artifact from the workflow run and extract `app-debug.apk`.
 The workflow also runs on pushes to `main` or `master`. It produces a debug APK for testing/personal installation, not a Play Store signed release.
+
+### SDK setup troubleshooting
+This workflow uses the Android SDK already installed on GitHub-hosted Ubuntu runners, avoiding the `android-actions/setup-android` step. If it still fails, copy the exact error message from the Actions log so the SDK path or license handling can be adjusted.
